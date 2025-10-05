@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: msvc-clients
+
+msvc-users:
+  ribbon:
+    listOfServers: localhost:8001,localhost:8002
